@@ -44,7 +44,7 @@ products.forEach(function (product) {
 });
 // ===== AI CHATBOT =====
 
-// Proxy URL: the real API key lives in Render's environment variables, never here
+// Proxy URL: the real API key lives in Render
 const proxyUrl = "https://proxy-key-lcd9.onrender.com/chat";
 
 // Business facts and guardrails, sent with every question
