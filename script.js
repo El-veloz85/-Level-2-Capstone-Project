@@ -1,28 +1,3 @@
-const CHAT_KEY = "elVelozChat";
-let chatHistory = [];
-
-function saveChat() {
-  localStorage.setItem(CHAT_KEY, JSON.stringify(chatHistory));
-}
-
-function loadChat() {
-  const saved = localStorage.getItem(CHAT_KEY);
-  if (!saved) return;
-  try {
-    chatHistory = JSON.parse(saved);
-  } catch (e) {
-    chatHistory = [];
-  }
-  chatHistory.forEach(function (msg) {
-    showMessage(msg.role, msg.text);
-  });
-}
-function showMessage(role, text) {
-  const chatBox = document.getElementById("chat-box"); // use your real id
-  const p = document.createElement("p");
-  p.textContent = (role === "user" ? "You: " : "Bot: ") + text;
-  chatBox.appendChild(p);
-}
 const products = [
   {
     name: "Monthly Lawn Subscription (Small Yard)",
@@ -141,5 +116,3 @@ function clearChat() {
 }
 
 chatForm.addEventListener("submit", askStore);
-
-loadChat();
