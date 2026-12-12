@@ -2,7 +2,7 @@ const products = [
   {
     name: "Monthly Lawn Subscription (Small Yard)",
     description: "Recurring monthly lawn care for small yards.",
-    price: "[YOUR PRICE]",
+    price: "$75",
   },
   {
     name: "Mow, Edge and Cleanup (Small/Medium)",
