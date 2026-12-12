@@ -1,23 +1,34 @@
+// ===== PRODUCTS =====
 const products = [
   {
+    badge: "🌿",
     name: "Monthly Lawn Subscription (Small Yard)",
     description: "Recurring monthly lawn care for small yards.",
-    price: "$75",
+    price: "$75/month",
   },
   {
+    badge: "✂️",
     name: "Mow, Edge and Cleanup (Small/Medium)",
     description: "A la carte service for a standard yard.",
     price: "$45",
   },
   {
+    badge: "🚜",
     name: "Mow, Edge and Cleanup (Large)",
     description: "A la carte service for larger yards, priced by size.",
     price: "$65+",
   },
   {
+    badge: "🌸",
     name: "Flower Bed Refresh",
     description: "Fresh beds, with mulch included.",
     price: "From $175",
+  },
+  {
+    badge: "🌳",
+    name: "Tree Trimming",
+    description: "Shaping and trimming for healthy, tidy trees.",
+    price: "From $90",
   },
 ];
 
