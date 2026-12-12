@@ -2,7 +2,7 @@ const products = [
   {
     name: "Monthly Lawn Subscription (Small Yard)",
     description: "Recurring monthly lawn care for small yards.",
-    price: "$75",
+    price: "$65",
   },
   {
     name: "Mow, Edge and Cleanup (Small/Medium)",
@@ -12,7 +12,7 @@ const products = [
   {
     name: "Mow, Edge and Cleanup (Large)",
     description: "A la carte service for larger yards, priced by size.",
-    price: "$65+",
+    price: "$75+",
   },
   {
     name: "Flower Bed Refresh",
